@@ -1,3 +1,5 @@
+# CodeRower_Assignment
+
 # Assignment Project - Backend & Frontend
 
 This project implements a REST API backend and frontend as per the assignment requirements.
@@ -111,4 +113,3 @@ Body: { "remark": "I am done with task" }
 - MongoDB connection is configured to use the provided connection string
 - CORS is enabled for frontend-backend communication
 - The application follows REST API principles as required
-
